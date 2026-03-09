@@ -4,7 +4,7 @@
 # Matthew Fiakpornu
 
 <img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=6AA6FF&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%40+Colgate+University;Seeking+SWE+Internships+for+2025+%2F+2026;Open+to+Opportunities+in+Backend+%26+Systems;Lets+connect+and+build+something+great."
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=6AA6FF&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%40+Colgate+University;Seeking+SWE+Internships;Open+to+Opportunities+in+Backend+%26+Systems;Lets+connect+and+build+something+great."
 />
 
 </div>
@@ -68,20 +68,3 @@ src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=6AA6FF
 
 <div align="center">
 
-![Matthew's GitHub Stats](https://github-readme-stats.vercel.app/api?username=matthdev11&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=matthdev11&layout=compact&theme=tokyonight)
-
-![Streak](https://streak-stats.demolab.com?user=matthdev11&theme=tokyonight)
-
-</div>
-
----
-
-## 🔗 Connect
-
-<a href="http://www.linkedin.com/in/matthew-fiakpornu" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
