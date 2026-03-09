@@ -4,7 +4,7 @@
 # Matthew Fiakpornu
 
 <img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=6AA6FF&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%40+Colgate+University;Building+my+skills+one+project+at+a+time.;Always+learning.+Always+growing."
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=900&color=6AA6FF&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%40+Colgate+University;Seeking+SWE+Internships+for+2025+%2F+2026;Open+to+Opportunities+in+Backend+%26+Systems;Lets+connect+and+build+something+great."
 />
 
 </div>
